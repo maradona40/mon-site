@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjamy TCHIBINDA MAKAYA - Développeur Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <header>
+    <div class="logo">BENJAMY<span>.</span></div>
+    <div class="menu-btn" id="menu-btn">☰</div>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À Propos</a>
+      <a href="#cours">Cours HTML</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ACCUEIL -->
+  <section class="hero" id="accueil">
+    <img src="WhatsApp Image 2026-11-28 at 08.47.50.jpeg" alt="Benjamy TCHIBINDA MAKAYA">
+    <h1>Salut, moi c'est <span>Benjamy</span></h1>
+    <h2>Eddy Prince TCHIBINDA MAKAYA</h2>
+    <p>Je suis un jeune développeur web de Libreville, Gabon. J'apprends le HTML, CSS et JavaScript pour créer des sites web modernes.</p>
+    <a href="#contact" class="btn">Me Contacter</a>
+    <a href="#cours" class="btn btn2">Voir mes cours</a>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos">
+    <h2 class="titre-section">À Propos de Moi</h2>
+    <div class="card">
+      <p>👋 Bonjour ! Je m'appelle <b>Benjamy Eddy Prince TCHIBINDA MAKAYA</b>.</p>
+      <p>Je suis passionné par l'informatique et la création de sites web. Mon objectif est de devenir un grand développeur et d'aider les entreprises au Gabon à être présentes sur internet.</p>
+      <p><b>Ce que je sais faire :</b></p>
+      <ul>
+        <li>✅ HTML - Créer la structure d'un site</li>
+        <li>✅ CSS - Rendre le site beau</li>
+        <li>✅ JavaScript - Rendre le site interactif</li>
+        <li>✅ Publier un site sur Netlify</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COURS -->
+  <section id="cours">
+    <h2 class="titre-section">Mon Cours HTML</h2>
+    <div class="card">
+      <h3>Leçon 1 : C'est quoi le HTML ?</h3>
+      <p>Le HTML c'est comme les briques d'une maison. C'est lui qui construit la page.</p>
+      <p><code>&lt;h1&gt;Bonjour&lt;/h1&gt;</code> = Un grand titre</p>
+      <p><code>&lt;p&gt;Mon texte&lt;/p&gt;</code> = Un paragraphe</p>
+      <p><code>&lt;img src="photo.jpg"&gt;</code> = Une image</p>
+      <p><code>&lt;a href="..."&gt;Clique&lt;/a&gt;</code> = Un lien</p>
+    </div>
+    <div class="card">
+      <h3>Leçon 2 : Le CSS</h3>
+      <p>Le CSS c'est la peinture et la décoration de la maison. C'est lui qui rend le site beau, avec les couleurs, les tailles et les formes rondes.</p>
+    </div>
+    <div class="card">
+      <h3>Leçon 3 : JavaScript</h3>
+      <p>JavaScript c'est l'électricité de la maison. C'est lui qui rend le site vivant : le menu qui s'ouvre, le bouton qui réagit, le formulaire qui envoie.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT - VERSION CORRIGÉE NETLIFY -->
+  <section id="contact">
+    <h2 class="titre-section">Contacte-moi</h2>
+    <div class="card">
+      <p>Tu as un projet ? Envoie-moi un message, je te réponds vite !</p>
+
+      <form id="form-contact" name="contact-benjamy" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact-benjamy">
+        <p style="display:none;">
+          <label>Ne pas remplir : <input name="bot-field"></label>
+        </p>
+
+        <input type="text" name="nom" id="nom" placeholder="Ton nom" required>
+        <input type="email" name="email" placeholder="Ton email" required>
+        <textarea name="message" rows="4" placeholder="Ton message pour Benjamy..." required></textarea>
+        <button class="btn-send" type="submit">Envoyer le message</button>
+      </form>
+      <p id="msg-confirmation" style="display:none; color:green; font-weight:bold; margin-top:15px;">✅ Merci ! Ton message a bien été envoyé.</p>
+
+      <div class="infos-contact">
+        <p>📍 Libreville, Gabon</p>
+        <p>📧 Email : princetchibinda02@gmail.com</p>
+        <p>📱 WhatsApp : +241 76 24 48 16</p>
+        <p>📱 WhatsApp : +241 77 75 01 62</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Benjamy Eddy Prince TCHIBINDA MAKAYA - Fait avec ❤️ à Libreville</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
